@@ -1,5 +1,5 @@
 // GANTI URL DI BAWAH DENGAN URL WEB APP GOOGLE APPS SCRIPT ANDA.
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyzkanUqPnsKClcLhR3PzOy_sGtNspE8J8m4WNqwS8Xy7TIaltukEDrLU-nFFpUmK8/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbza5VQwsg5Y-Q17msay_52vUFyztx2_SVirBO7UwX131T1bqggPAjADTyIjxDQ47s3Adg/exec";
 
 const form = document.getElementById("guestForm");
 const button = document.getElementById("submitBtn");
@@ -23,7 +23,7 @@ setTimestamp();
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  if (GOOGLE_SCRIPT_URL === "https://script.google.com/macros/s/AKfycbyzkanUqPnsKClcLhR3PzOy_sGtNspE8J8m4WNqwS8Xy7TIaltukEDrLU-nFFpUmK8/exec) {
+  if (GOOGLE_SCRIPT_URL === "https://script.google.com/macros/s/AKfycbza5VQwsg5Y-Q17msay_52vUFyztx2_SVirBO7UwX131T1bqggPAjADTyIjxDQ47s3Adg/exec) {
     statusBox.textContent = "URL Google Apps Script belum dipasang.";
     statusBox.className = "status error";
     return;
