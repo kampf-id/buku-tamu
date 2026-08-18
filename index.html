@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buku Tamu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="guestbook-card">
+      <div class="header">
+        <div class="badge">BUKU TAMU</div>
+        <h1>Selamat Datang</h1>
+        <p>Silakan isi data kunjungan Anda.</p>
+      </div>
+
+      <form id="guestForm">
+        <div class="grid">
+          <label>Nama Lengkap <span>*</span>
+            <input name="nama" type="text" required autocomplete="name" placeholder="Masukkan nama lengkap">
+          </label>
+
+          <label>Instansi / Asal
+            <input name="instansi" type="text" placeholder="Nama instansi atau asal">
+          </label>
+
+          <label>No. WhatsApp / Telepon
+            <input name="whatsapp" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx">
+          </label>
+
+          <label>Email
+            <input name="email" type="email" autocomplete="email" placeholder="nama@email.com">
+          </label>
+
+          <label class="full">Keperluan / Tujuan Kunjungan
+            <input name="keperluan" type="text" placeholder="Contoh: Pertemuan, konsultasi, kunjungan">
+          </label>
+
+          <label class="full">Pesan / Kesan
+            <textarea name="pesan" rows="4" placeholder="Tulis pesan atau kesan Anda"></textarea>
+          </label>
+        </div>
+
+        <label class="consent">
+          <input name="persetujuan" type="checkbox" value="Ya" required>
+          <span>Saya menyetujui data kunjungan ini dicatat sebagai buku tamu.</span>
+        </label>
+
+        <input type="hidden" name="timestamp" id="timestamp">
+
+        <button type="submit" id="submitBtn">KIRIM BUKU TAMU</button>
+        <div id="status" class="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
